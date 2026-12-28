@@ -1,5 +1,5 @@
 # Arsh Mansuri portfolio
 
-Recruiter portfolio for Arsh Mansuri. Static site: open `index.html`.
+The site now lives at https://arshh-mansuri.github.io
 
-Live site is published with GitHub Pages from this repository.
+This repository redirects the old `/portfolio/` address to that page.
